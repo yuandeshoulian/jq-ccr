@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(nul)",
+      "Bash(dir:*)",
+      "Bash(if [ -f \"e:\\workspace\\jasion\\jq-ccr\\proxy_debug.log\" ])",
+      "Bash(then mv \"e:\\workspace\\jasion\\jq-ccr\\proxy_debug.log\" \"e:\\workspace\\jasion\\jq-ccr\\logs\"\"; fi && if [ -f \"e:workspacejasionjq-ccrtool_calls.log\" ]; then mv \"e:workspacejasionjq-ccrtool_calls.log\" \"e:workspacejasionjq-ccrlogs\"\")",
+      "Bash(fi)",
+      "Bash(if [ -f \"e:\\workspace\\jasion\\jq-ccr\\requests_all.txt\" ])",
+      "Bash(then mv \"e:\\workspace\\jasion\\jq-ccr\\requests_all.txt\" \"e:\\workspace\\jasion\\jq-ccr\\logs\"\"; fi && if [ -f \"e:workspacejasionjq-ccrrequests_tool_calls.txt\" ]; then mv \"e:workspacejasionjq-ccrrequests_tool_calls.txt\" \"e:workspacejasionjq-ccrlogs\"\")",
+      "Bash(if [ -f \"e:\\workspace\\jasion\\jq-ccr\\requests_grouped.txt\" ])",
+      "Bash(then mv \"e:\\workspace\\jasion\\jq-ccr\\requests_grouped.txt\" \"e:\\workspace\\jasion\\jq-ccr\\logs\"\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
